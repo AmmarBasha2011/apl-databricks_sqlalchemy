@@ -1,0 +1,20 @@
+{
+  "name": "databricks_sqlalchemy",
+  "package": "databricks-sqlalchemy",
+  "version": "1.0.0",
+  "title": "مكتبة databricks_sqlalchemy — مكتبة databricks للغة APL للغة APL",
+  "description": "مكتبة databricks للغة APL. كلمات عربية للغة APL تلف حزمة databricks.",
+  "entry": "databricks_sqlalchemy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "databricks-sqlalchemy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "databricks_sqlalchemy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-databricks_sqlalchemy"
+}
